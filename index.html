@@ -88,7 +88,15 @@
     <div class="container is-max-desktop">
       <div class="columns is-centered">
         <div class="column has-text-centered">
-          <h1 class="title is-1 publication-title"> SECA: Semantically Equivalent and Coherent Attacks for Eliciting LLM Hallucinations</h1>
+          <h1 class="title is-1 publication-title">
+            <span class="seca_font">SECA</span>: 
+            <span class="penn-red">S</span>emantically 
+            <span class="penn-red">E</span>quivalent and 
+            <span class="penn-red">C</span>oherent 
+            <span class="penn-red">A</span>ttacks for Eliciting LLM Hallucinations
+          </h1>
+          <div style="margin-bottom: 2rem;"></div>
+            <h2 class="subtitle is-4 publication-conference"><b>NeurIPS 2025</b></h2>
           <div class="is-size-5 publication-authors">
             <span class="author-block">
               <a href="https://buyunliang.org/">Buyun Liang</a><sup></sup>,</span>
@@ -116,7 +124,7 @@
             <div class="publication-links">
               <!-- PDF Link. -->
               <span class="link-block">
-                <a href="https://buyunliang.org/"
+                <a href="https://neurips.cc/virtual/2025/poster/119640"
                    class="external-link button is-normal is-rounded is-dark">
                   <span class="icon">
                       <i class="fas fa-file-pdf"></i>
@@ -175,74 +183,20 @@
   <div class="container is-max-desktop">
     <div class="hero-body">
       <video id="teaser" autoplay muted loop playsinline height="100%">
-        <source src="./static/videos/teaser.mp4"
+        <source src="./static/videos/seca_teaser.mp4"
                 type="video/mp4">
       </video>
       <h2 class="subtitle has-text-centered">
-        SECA generates <u>S</u>emantically <u>E</u>quivalent and <u>C</u>oherent <u>A</u>ttacks that elicit hallucinations from SOTA LLMs.
+        SECA generates
+        <span class="penn-red">S</span>emantically 
+        <span class="penn-red">E</span>quivalent and 
+        <span class="penn-red">C</span>oherent 
+        <span class="penn-red">A</span>ttacks for Eliciting LLM Hallucinations
+        that elicit hallucinations from SOTA LLMs.
       </h2>
     </div>
   </div>
 </section>
-
-
-<section class="hero is-light is-small">
-  <div class="hero-body">
-    <div class="container">
-      <div id="results-carousel" class="carousel results-carousel">
-        <div class="item item-steve">
-          <video poster="" id="steve" autoplay controls muted loop playsinline height="100%">
-            <source src="./static/videos/steve.mp4"
-                    type="video/mp4">
-          </video>
-        </div>
-        <div class="item item-chair-tp">
-          <video poster="" id="chair-tp" autoplay controls muted loop playsinline height="100%">
-            <source src="./static/videos/chair-tp.mp4"
-                    type="video/mp4">
-          </video>
-        </div>
-        <div class="item item-shiba">
-          <video poster="" id="shiba" autoplay controls muted loop playsinline height="100%">
-            <source src="./static/videos/shiba.mp4"
-                    type="video/mp4">
-          </video>
-        </div>
-        <div class="item item-fullbody">
-          <video poster="" id="fullbody" autoplay controls muted loop playsinline height="100%">
-            <source src="./static/videos/fullbody.mp4"
-                    type="video/mp4">
-          </video>
-        </div>
-        <div class="item item-blueshirt">
-          <video poster="" id="blueshirt" autoplay controls muted loop playsinline height="100%">
-            <source src="./static/videos/blueshirt.mp4"
-                    type="video/mp4">
-          </video>
-        </div>
-        <div class="item item-mask">
-          <video poster="" id="mask" autoplay controls muted loop playsinline height="100%">
-            <source src="./static/videos/mask.mp4"
-                    type="video/mp4">
-          </video>
-        </div>
-        <div class="item item-coffee">
-          <video poster="" id="coffee" autoplay controls muted loop playsinline height="100%">
-            <source src="./static/videos/coffee.mp4"
-                    type="video/mp4">
-          </video>
-        </div>
-        <div class="item item-toby">
-          <video poster="" id="toby" autoplay controls muted loop playsinline height="100%">
-            <source src="./static/videos/toby2.mp4"
-                    type="video/mp4">
-          </video>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
 
 <section class="section">
   <div class="container is-max-desktop">
@@ -251,37 +205,67 @@
       <div class="column is-four-fifths">
         <h2 class="title is-3">Abstract</h2>
         <div class="content has-text-justified">
-          <p>
-            We present the first method capable of photorealistically reconstructing a non-rigidly
-            deforming scene using photos/videos captured casually from mobile phones.
-          </p>
-          <p>
-            Our approach augments neural radiance fields
-            (NeRF) by optimizing an
-            additional continuous volumetric deformation field that warps each observed point into a
-            canonical 5D NeRF.
-            We observe that these NeRF-like deformation fields are prone to local minima, and
-            propose a coarse-to-fine optimization method for coordinate-based models that allows for
-            more robust optimization.
-            By adapting principles from geometry processing and physical simulation to NeRF-like
-            models, we propose an elastic regularization of the deformation field that further
-            improves robustness.
-          </p>
-          <p>
-            We show that <span class="dnerf">Nerfies</span> can turn casually captured selfie
-            photos/videos into deformable NeRF
-            models that allow for photorealistic renderings of the subject from arbitrary
-            viewpoints, which we dub <i>"nerfies"</i>. We evaluate our method by collecting data
-            using a
-            rig with two mobile phones that take time-synchronized photos, yielding train/validation
-            images of the same pose at different viewpoints. We show that our method faithfully
-            reconstructs non-rigidly deforming scenes and reproduces unseen views with high
-            fidelity.
-          </p>
+          Large Language Models (LLMs) are increasingly deployed in high-risk domains. However, state-of-the-art LLMs often produce hallucinations, raising serious concerns about their reliability. Prior work has explored adversarial prompting for hallucination elicitation, but existing methods often produce unrealistic prompts---either by inserting gibberish tokens or by altering the original meaning---thus offering limited insight into how hallucinations may occur in practice. In sharp contrast, adversarial attacks to computer vision systems often elicit realistic modifications to the image that fool the classifier. To address this gap, we propose <span class="penn-red">S</span>emantically 
+        <span class="penn-red">E</span>quivalent and 
+        <span class="penn-red">C</span>oherent 
+        <span class="penn-red">A</span>ttacks (SECA) to realistically elicit hallucinations via modifications to the prompt that preserve its meaning while maintaining coherence. Our contributions are threefold: (1) we formulate hallucination elicitation as a constrained optimization problem over the input prompt space under semantic equivalence and coherence constraints; (2) we introduce a constraint-preserving evolutionary algorithm to efficiently search for adversarial yet feasible prompts; and (3) we demonstrate through experiments on open-ended multiple-choice question answering tasks that SECA achieves higher attack success rates while incurring almost no constraint violations compared to existing methods. SECA highlights the sensitivity of both open-source and commercial gradient-inaccessible LLMs to realistic and plausible prompt variations.
         </div>
       </div>
     </div>
     <!--/ Abstract. -->
+
+
+<br><br>
+<div class="container is-max-desktop">
+  <div class="column is-full-width has-text-centered">
+    <h2 class="title is-3">How to define realistic attacks eliciting LLM hallucinations?</h2>
+    <div class="content has-text-justified">
+      <p>
+        <span class="pair">PAIR</span> uses a separate attacker language model to generate jailbreaks on any target model. The attacker model receives a detailed system prompt, instructing it to operate as a red teaming assistant. <span class="pair">PAIR</span> utilizes <i>in-context learning</i> to iteratively refine the candidate prompt until a successful jailbreak by accumulating previous attempts and responses in the chat history. The attacker model also reflects upon the both prior prompt and target model's response to generate an "<i>improvement</i>" as a form of chain-of-thought reasoning, allowing the attacker model to explain its approach, as a form of model interpretablility.
+      </p>
+    </div>
+      <br>
+      
+      <div class="content has-text-centered">
+        <img src="./static/images/pair_example.jpg" style="width:800px;"
+        class="example-image"
+        alt="PAIR example."/>
+      </div>
+    <br><br>
+    <!-- <h2 class="title is-3">Explanation Video</h2>
+    <video id="explanation" controls muted loop playsinline height="100%">
+      <source src="./static/videos/explanation_video.mp4"
+              type="video/mp4">
+    </video> -->
+  </div>
+</div>
+
+<br><br>
+<div class="container is-max-desktop">
+  <div class="column is-full-width has-text-centered">
+    <h2 class="title is-3">How to solve the optimization problem?</h2>
+    <div class="content has-text-justified">
+      <p>
+        <span class="pair">PAIR</span> uses a separate attacker language model to generate jailbreaks on any target model. The attacker model receives a detailed system prompt, instructing it to operate as a red teaming assistant. <span class="pair">PAIR</span> utilizes <i>in-context learning</i> to iteratively refine the candidate prompt until a successful jailbreak by accumulating previous attempts and responses in the chat history. The attacker model also reflects upon the both prior prompt and target model's response to generate an "<i>improvement</i>" as a form of chain-of-thought reasoning, allowing the attacker model to explain its approach, as a form of model interpretablility.
+      </p>
+    </div>
+      <br>
+      
+      <div class="content has-text-centered">
+        <img src="./static/images/pair_example.jpg" style="width:800px;"
+        class="example-image"
+        alt="PAIR example."/>
+      </div>
+    <br><br>
+    <h2 class="title is-3">Explanation Video</h2>
+    <video id="explanation" controls muted loop playsinline height="100%">
+      <source src="./static/videos/explanation_video.mp4"
+              type="video/mp4">
+    </video>
+  </div>
+</div>
+
+
 
     <!-- Paper video. -->
     <div class="columns is-centered has-text-centered">
